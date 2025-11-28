@@ -1,0 +1,6 @@
+﻿{
+    "image": "mcr.microsoft.com/vscode/devcontainers/javascript-node:18",
+    "features": {},
+    "forwardPorts": [1880],
+    "postCreateCommand": "npm install && npm start"
+}

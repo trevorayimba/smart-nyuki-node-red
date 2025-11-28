@@ -1,0 +1,13 @@
+﻿{
+  "name": "smart-nyuki-node-red",
+  "version": "1.0.0",
+  "description": "SMART NYUKI - Live from GitHub Codespaces",
+  "main": "node-red",
+  "scripts": {
+    "start": "node-red -u ."
+  },
+  "dependencies": {
+    "node-red": "^3.1.0",
+    "node-red-dashboard": "^3.6.0"
+  }
+}
